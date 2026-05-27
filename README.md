@@ -65,6 +65,10 @@ Basic directory enumeration with:
 
 $$$$$$$$$
 
+## 🖥️ Interface Preview
+
+![ShadowCheck](assets/preview.png)
+
 ##  Installation
 
 ```bash
