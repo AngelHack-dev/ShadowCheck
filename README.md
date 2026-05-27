@@ -67,7 +67,9 @@ $$$$$$$$$
 
 ## 🖥️ Interface Preview
 
-![ShadowCheck](assets/preview.png)
+<p align="center">
+  <img src="preview.png" width="750">
+</p>
 
 ##  Installation
 
